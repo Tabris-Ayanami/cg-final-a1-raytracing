@@ -1,0 +1,92 @@
+
+Begin Material
+
+Material White
+
+Prop diffuseColor RGB 0.725 0.71 0.68
+
+Material Red
+
+Prop diffuseColor RGB 0.63 0.065 0.05
+
+Material Green
+
+Prop diffuseColor RGB 0.14 0.45 0.091
+
+
+Material Glass 2
+Prop absorbed RGB 1 1 1
+Prop ior Float 1.5
+
+Material Gold 3
+Prop reflect RGB 1.0 0.782 0.344
+
+End
+
+Begin Model
+
+Model Wall
+Translation 0.0 0.0 1028.0
+Plane LeftWall Red
+N  -1.0 0.0 0.0
+P 278.0 278.0 278.0
+U 0 -556.0 0
+V 0 0 -556.0
+
+Plane RightWall Green
+N 1.0 0.0 0.0
+P -278.0 278.0 278
+U 0 -556 0
+V 0 0 -556.0
+
+Plane TopWall White
+N 0.0 -1.0 0.0
+P 278.0 278.0 278
+U -556 0 0
+V 0 0 -556
+
+Plane BottomWall White
+N 0.0 1.0 0.0
+P 278.0 -278.0 278
+U -556 0 0
+V 0 0 -556
+
+Plane BackWall White
+N 0.0 0.0 -1.0
+P 278.0 278.0 278
+U -556 0 0
+V 0 -556 0
+
+End
+
+Begin Model
+Model GlassSphere
+Translation -115 -173 950
+Sphere GlassSphere Glass
+N 0 0 1
+P 0 0 0
+R 105
+End
+
+Begin Model
+Model GoldSphere
+Translation 120 -173 1050
+Sphere GoldSphere Gold
+N 0 0 1
+P 0 0 0
+R 105
+End
+
+Begin Light
+
+Area TopLight
+# Intensity , radiance or irradiance Value
+IRV 47.8384 38.5664 31.0808
+# Position
+P 60 275 1088
+# U axis
+U -120 0 0
+# V axis
+V 0 0 -120
+
+End

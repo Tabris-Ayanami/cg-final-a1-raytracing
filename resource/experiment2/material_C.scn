@@ -1,0 +1,19 @@
+# Lab2 preset material_C. RGB wavelength approximation 650/550/450 nm.
+Begin Material
+Material Surface 5
+Prop ambientColor RGB 0.12 0.04 0.02
+Prop diffuseColor RGB 0 0 0
+Prop specularColor RGB 0.187508752 0.190944907 0.197211176
+Prop specularEx Float 64
+Prop eta RGB 2.52733328 2.55197755 2.59701134
+Prop kappa RGB 0.0176096843 0.0230697845 0.0381717517
+Prop roughness Float 0.3
+Prop conductor Float 1
+Prop shadows Float 0
+Prop exposure Float 1
+End
+Begin Light
+Point Key
+IRV 48 48 48
+P -3 3 -4
+End

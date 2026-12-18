@@ -1,0 +1,4 @@
+newmtl SurfaceOBJ
+Kd 0.24 0.04 0.02
+Ks 0.8 0.8 0.8
+Ns 128

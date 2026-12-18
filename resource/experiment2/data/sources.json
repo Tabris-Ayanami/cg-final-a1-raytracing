@@ -1,0 +1,27 @@
+{
+  "Cu": {
+    "url": "https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/c5c2f188e848453def5970e347399d653df2ffc2/database/data/main/Cu/nk/Johnson.yml",
+    "commit": "c5c2f188e848453def5970e347399d653df2ffc2",
+    "file": "Cu_Johnson.yml",
+    "sha256": "265ef243207866361daff0544b5d11fe7142bb2ec79681913546d4334f81a009"
+  },
+  "Fe": {
+    "url": "https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/c5c2f188e848453def5970e347399d653df2ffc2/database/data/main/Fe/nk/Johnson.yml",
+    "commit": "c5c2f188e848453def5970e347399d653df2ffc2",
+    "file": "Fe_Johnson.yml",
+    "sha256": "8d774beaac808662370242790c18b9998a9856ba850d9f35c45f6db3da31a7cd"
+  },
+  "C": {
+    "url": "https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/c5c2f188e848453def5970e347399d653df2ffc2/database/data/main/C/nk/Larruquert.yml",
+    "commit": "c5c2f188e848453def5970e347399d653df2ffc2",
+    "file": "C_Larruquert.yml",
+    "sha256": "fe6ab9ad496ee18aad6f553c8f014f93019cd78afedff7e7cce10c768bc4cfdc"
+  },
+  "Sn": {
+    "url": "https://feff.phys.washington.edu/optical-constants/data/Sn_optical.zip",
+    "file": "Sn.index.dat",
+    "sha256": "000d0e101f12a50710da41bf21a6c3ea770086360062e9ca0e64f1a3a9632ec2",
+    "model": "Corvus FEFF10, mp-84, full fine structure, no occupied-DOS convolution",
+    "paper": "https://arxiv.org/abs/2108.10981"
+  }
+}

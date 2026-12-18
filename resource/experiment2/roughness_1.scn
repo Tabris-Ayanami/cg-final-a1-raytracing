@@ -1,0 +1,19 @@
+# Lab2 preset roughness_1. RGB wavelength approximation 650/550/450 nm.
+Begin Material
+Material Surface 5
+Prop ambientColor RGB 0.12 0.04 0.02
+Prop diffuseColor RGB 0 0 0
+Prop specularColor RGB 0.935218103 0.623510148 0.538257691
+Prop specularEx Float 64
+Prop eta RGB 0.237798595 1.00662687 1.24044118
+Prop kappa RGB 3.62641452 2.58230746 2.39294118
+Prop roughness Float 0.1
+Prop conductor Float 1
+Prop shadows Float 0
+Prop exposure Float 1
+End
+Begin Light
+Point Key
+IRV 48 48 48
+P -3 3 -4
+End

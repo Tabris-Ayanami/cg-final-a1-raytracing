@@ -1,0 +1,96 @@
+Begin Material
+Material White 5
+Prop diffuseColor RGB 0.74 0.74 0.74
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 0
+Material Red 5
+Prop diffuseColor RGB 0.7 0.045 0.035
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 0
+Material Green 5
+Prop diffuseColor RGB 0.05 0.5 0.12
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 0
+Material Blue 5
+Prop diffuseColor RGB 0.06 0.18 0.65
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 0
+Material Mirror 5
+Prop diffuseColor RGB 0.65 0.65 0.65
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0.92
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 0
+Material Glass 5
+Prop diffuseColor RGB 0.8 0.8 0.8
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0.97
+Prop ior Float 1.5
+Prop shadows Float 0
+End
+Begin Model
+Model Cornell
+Plane Floor White
+P -2 0 -1
+U 4 0 0
+V 0 0 4
+N 0 -1 0
+Plane Ceiling White
+P -2 4 -1
+U 0 0 4
+V 4 0 0
+N 0 1 0
+Plane Back White
+P -2 0 3
+U 4 0 0
+V 0 4 0
+N 0 0 1
+Plane Left Green
+P -2 0 -1
+U 0 0 4
+V 0 4 0
+N -1 0 0
+Plane Right Red
+P 2 0 -1
+U 0 4 0
+V 0 0 4
+N 1 0 0
+Sphere MirrorBall Mirror
+P -0.87 0.85 0.5
+R 0.85
+N 0 1 0
+Sphere GlassBall Glass
+P 0.88 0.8 1.05
+R 0.8
+N 0 1 0
+Plane BlueTarget Blue
+P 0.55 0 2.97
+U 0.48 0 0
+V 0 2.4 0
+N 0 0 -1
+End
+Begin Light
+Point Key
+P 0 3.65 -0.05
+IRV 38 38 38
+End

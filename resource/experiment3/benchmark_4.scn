@@ -1,0 +1,871 @@
+Begin Material
+Material White 5
+Prop diffuseColor RGB 0.74 0.74 0.74
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 1
+Material Red 5
+Prop diffuseColor RGB 0.7 0.045 0.035
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 1
+Material Green 5
+Prop diffuseColor RGB 0.05 0.5 0.12
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 1
+Material Blue 5
+Prop diffuseColor RGB 0.06 0.18 0.65
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 1
+Material Mirror 5
+Prop diffuseColor RGB 0.65 0.65 0.65
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0.92
+Prop transmission Float 0
+Prop ior Float 1.5
+Prop shadows Float 1
+Material Glass 5
+Prop diffuseColor RGB 0.8 0.8 0.8
+Prop specularColor RGB 0.03 0.03 0.03
+Prop specularEx Float 64
+Prop mirror Float 0
+Prop transmission Float 0.97
+Prop ior Float 1.5
+Prop shadows Float 1
+End
+Begin Model
+Model Cornell
+Triangle Floor_0_0_0 White
+V1 -2 0 -1
+V2 -1 0 -1
+V3 -1 0 0
+N 0 -1 0
+Triangle Floor_0_0_1 White
+V1 -2 0 -1
+V2 -1 0 0
+V3 -2 0 0
+N 0 -1 0
+Triangle Floor_1_0_0 White
+V1 -1 0 -1
+V2 0 0 -1
+V3 0 0 0
+N 0 -1 0
+Triangle Floor_1_0_1 White
+V1 -1 0 -1
+V2 0 0 0
+V3 -1 0 0
+N 0 -1 0
+Triangle Floor_2_0_0 White
+V1 0 0 -1
+V2 1 0 -1
+V3 1 0 0
+N 0 -1 0
+Triangle Floor_2_0_1 White
+V1 0 0 -1
+V2 1 0 0
+V3 0 0 0
+N 0 -1 0
+Triangle Floor_3_0_0 White
+V1 1 0 -1
+V2 2 0 -1
+V3 2 0 0
+N 0 -1 0
+Triangle Floor_3_0_1 White
+V1 1 0 -1
+V2 2 0 0
+V3 1 0 0
+N 0 -1 0
+Triangle Floor_0_1_0 White
+V1 -2 0 0
+V2 -1 0 0
+V3 -1 0 1
+N 0 -1 0
+Triangle Floor_0_1_1 White
+V1 -2 0 0
+V2 -1 0 1
+V3 -2 0 1
+N 0 -1 0
+Triangle Floor_1_1_0 White
+V1 -1 0 0
+V2 0 0 0
+V3 0 0 1
+N 0 -1 0
+Triangle Floor_1_1_1 White
+V1 -1 0 0
+V2 0 0 1
+V3 -1 0 1
+N 0 -1 0
+Triangle Floor_2_1_0 White
+V1 0 0 0
+V2 1 0 0
+V3 1 0 1
+N 0 -1 0
+Triangle Floor_2_1_1 White
+V1 0 0 0
+V2 1 0 1
+V3 0 0 1
+N 0 -1 0
+Triangle Floor_3_1_0 White
+V1 1 0 0
+V2 2 0 0
+V3 2 0 1
+N 0 -1 0
+Triangle Floor_3_1_1 White
+V1 1 0 0
+V2 2 0 1
+V3 1 0 1
+N 0 -1 0
+Triangle Floor_0_2_0 White
+V1 -2 0 1
+V2 -1 0 1
+V3 -1 0 2
+N 0 -1 0
+Triangle Floor_0_2_1 White
+V1 -2 0 1
+V2 -1 0 2
+V3 -2 0 2
+N 0 -1 0
+Triangle Floor_1_2_0 White
+V1 -1 0 1
+V2 0 0 1
+V3 0 0 2
+N 0 -1 0
+Triangle Floor_1_2_1 White
+V1 -1 0 1
+V2 0 0 2
+V3 -1 0 2
+N 0 -1 0
+Triangle Floor_2_2_0 White
+V1 0 0 1
+V2 1 0 1
+V3 1 0 2
+N 0 -1 0
+Triangle Floor_2_2_1 White
+V1 0 0 1
+V2 1 0 2
+V3 0 0 2
+N 0 -1 0
+Triangle Floor_3_2_0 White
+V1 1 0 1
+V2 2 0 1
+V3 2 0 2
+N 0 -1 0
+Triangle Floor_3_2_1 White
+V1 1 0 1
+V2 2 0 2
+V3 1 0 2
+N 0 -1 0
+Triangle Floor_0_3_0 White
+V1 -2 0 2
+V2 -1 0 2
+V3 -1 0 3
+N 0 -1 0
+Triangle Floor_0_3_1 White
+V1 -2 0 2
+V2 -1 0 3
+V3 -2 0 3
+N 0 -1 0
+Triangle Floor_1_3_0 White
+V1 -1 0 2
+V2 0 0 2
+V3 0 0 3
+N 0 -1 0
+Triangle Floor_1_3_1 White
+V1 -1 0 2
+V2 0 0 3
+V3 -1 0 3
+N 0 -1 0
+Triangle Floor_2_3_0 White
+V1 0 0 2
+V2 1 0 2
+V3 1 0 3
+N 0 -1 0
+Triangle Floor_2_3_1 White
+V1 0 0 2
+V2 1 0 3
+V3 0 0 3
+N 0 -1 0
+Triangle Floor_3_3_0 White
+V1 1 0 2
+V2 2 0 2
+V3 2 0 3
+N 0 -1 0
+Triangle Floor_3_3_1 White
+V1 1 0 2
+V2 2 0 3
+V3 1 0 3
+N 0 -1 0
+Triangle Ceiling_0_0_0 White
+V1 -2 4 -1
+V2 -2 4 0
+V3 -1 4 0
+N 0 1 0
+Triangle Ceiling_0_0_1 White
+V1 -2 4 -1
+V2 -1 4 0
+V3 -1 4 -1
+N 0 1 0
+Triangle Ceiling_1_0_0 White
+V1 -2 4 0
+V2 -2 4 1
+V3 -1 4 1
+N 0 1 0
+Triangle Ceiling_1_0_1 White
+V1 -2 4 0
+V2 -1 4 1
+V3 -1 4 0
+N 0 1 0
+Triangle Ceiling_2_0_0 White
+V1 -2 4 1
+V2 -2 4 2
+V3 -1 4 2
+N 0 1 0
+Triangle Ceiling_2_0_1 White
+V1 -2 4 1
+V2 -1 4 2
+V3 -1 4 1
+N 0 1 0
+Triangle Ceiling_3_0_0 White
+V1 -2 4 2
+V2 -2 4 3
+V3 -1 4 3
+N 0 1 0
+Triangle Ceiling_3_0_1 White
+V1 -2 4 2
+V2 -1 4 3
+V3 -1 4 2
+N 0 1 0
+Triangle Ceiling_0_1_0 White
+V1 -1 4 -1
+V2 -1 4 0
+V3 0 4 0
+N 0 1 0
+Triangle Ceiling_0_1_1 White
+V1 -1 4 -1
+V2 0 4 0
+V3 0 4 -1
+N 0 1 0
+Triangle Ceiling_1_1_0 White
+V1 -1 4 0
+V2 -1 4 1
+V3 0 4 1
+N 0 1 0
+Triangle Ceiling_1_1_1 White
+V1 -1 4 0
+V2 0 4 1
+V3 0 4 0
+N 0 1 0
+Triangle Ceiling_2_1_0 White
+V1 -1 4 1
+V2 -1 4 2
+V3 0 4 2
+N 0 1 0
+Triangle Ceiling_2_1_1 White
+V1 -1 4 1
+V2 0 4 2
+V3 0 4 1
+N 0 1 0
+Triangle Ceiling_3_1_0 White
+V1 -1 4 2
+V2 -1 4 3
+V3 0 4 3
+N 0 1 0
+Triangle Ceiling_3_1_1 White
+V1 -1 4 2
+V2 0 4 3
+V3 0 4 2
+N 0 1 0
+Triangle Ceiling_0_2_0 White
+V1 0 4 -1
+V2 0 4 0
+V3 1 4 0
+N 0 1 0
+Triangle Ceiling_0_2_1 White
+V1 0 4 -1
+V2 1 4 0
+V3 1 4 -1
+N 0 1 0
+Triangle Ceiling_1_2_0 White
+V1 0 4 0
+V2 0 4 1
+V3 1 4 1
+N 0 1 0
+Triangle Ceiling_1_2_1 White
+V1 0 4 0
+V2 1 4 1
+V3 1 4 0
+N 0 1 0
+Triangle Ceiling_2_2_0 White
+V1 0 4 1
+V2 0 4 2
+V3 1 4 2
+N 0 1 0
+Triangle Ceiling_2_2_1 White
+V1 0 4 1
+V2 1 4 2
+V3 1 4 1
+N 0 1 0
+Triangle Ceiling_3_2_0 White
+V1 0 4 2
+V2 0 4 3
+V3 1 4 3
+N 0 1 0
+Triangle Ceiling_3_2_1 White
+V1 0 4 2
+V2 1 4 3
+V3 1 4 2
+N 0 1 0
+Triangle Ceiling_0_3_0 White
+V1 1 4 -1
+V2 1 4 0
+V3 2 4 0
+N 0 1 0
+Triangle Ceiling_0_3_1 White
+V1 1 4 -1
+V2 2 4 0
+V3 2 4 -1
+N 0 1 0
+Triangle Ceiling_1_3_0 White
+V1 1 4 0
+V2 1 4 1
+V3 2 4 1
+N 0 1 0
+Triangle Ceiling_1_3_1 White
+V1 1 4 0
+V2 2 4 1
+V3 2 4 0
+N 0 1 0
+Triangle Ceiling_2_3_0 White
+V1 1 4 1
+V2 1 4 2
+V3 2 4 2
+N 0 1 0
+Triangle Ceiling_2_3_1 White
+V1 1 4 1
+V2 2 4 2
+V3 2 4 1
+N 0 1 0
+Triangle Ceiling_3_3_0 White
+V1 1 4 2
+V2 1 4 3
+V3 2 4 3
+N 0 1 0
+Triangle Ceiling_3_3_1 White
+V1 1 4 2
+V2 2 4 3
+V3 2 4 2
+N 0 1 0
+Triangle Back_0_0_0 White
+V1 -2 0 3
+V2 -1 0 3
+V3 -1 1 3
+N 0 0 1
+Triangle Back_0_0_1 White
+V1 -2 0 3
+V2 -1 1 3
+V3 -2 1 3
+N 0 0 1
+Triangle Back_1_0_0 White
+V1 -1 0 3
+V2 0 0 3
+V3 0 1 3
+N 0 0 1
+Triangle Back_1_0_1 White
+V1 -1 0 3
+V2 0 1 3
+V3 -1 1 3
+N 0 0 1
+Triangle Back_2_0_0 White
+V1 0 0 3
+V2 1 0 3
+V3 1 1 3
+N 0 0 1
+Triangle Back_2_0_1 White
+V1 0 0 3
+V2 1 1 3
+V3 0 1 3
+N 0 0 1
+Triangle Back_3_0_0 White
+V1 1 0 3
+V2 2 0 3
+V3 2 1 3
+N 0 0 1
+Triangle Back_3_0_1 White
+V1 1 0 3
+V2 2 1 3
+V3 1 1 3
+N 0 0 1
+Triangle Back_0_1_0 White
+V1 -2 1 3
+V2 -1 1 3
+V3 -1 2 3
+N 0 0 1
+Triangle Back_0_1_1 White
+V1 -2 1 3
+V2 -1 2 3
+V3 -2 2 3
+N 0 0 1
+Triangle Back_1_1_0 White
+V1 -1 1 3
+V2 0 1 3
+V3 0 2 3
+N 0 0 1
+Triangle Back_1_1_1 White
+V1 -1 1 3
+V2 0 2 3
+V3 -1 2 3
+N 0 0 1
+Triangle Back_2_1_0 White
+V1 0 1 3
+V2 1 1 3
+V3 1 2 3
+N 0 0 1
+Triangle Back_2_1_1 White
+V1 0 1 3
+V2 1 2 3
+V3 0 2 3
+N 0 0 1
+Triangle Back_3_1_0 White
+V1 1 1 3
+V2 2 1 3
+V3 2 2 3
+N 0 0 1
+Triangle Back_3_1_1 White
+V1 1 1 3
+V2 2 2 3
+V3 1 2 3
+N 0 0 1
+Triangle Back_0_2_0 White
+V1 -2 2 3
+V2 -1 2 3
+V3 -1 3 3
+N 0 0 1
+Triangle Back_0_2_1 White
+V1 -2 2 3
+V2 -1 3 3
+V3 -2 3 3
+N 0 0 1
+Triangle Back_1_2_0 White
+V1 -1 2 3
+V2 0 2 3
+V3 0 3 3
+N 0 0 1
+Triangle Back_1_2_1 White
+V1 -1 2 3
+V2 0 3 3
+V3 -1 3 3
+N 0 0 1
+Triangle Back_2_2_0 White
+V1 0 2 3
+V2 1 2 3
+V3 1 3 3
+N 0 0 1
+Triangle Back_2_2_1 White
+V1 0 2 3
+V2 1 3 3
+V3 0 3 3
+N 0 0 1
+Triangle Back_3_2_0 White
+V1 1 2 3
+V2 2 2 3
+V3 2 3 3
+N 0 0 1
+Triangle Back_3_2_1 White
+V1 1 2 3
+V2 2 3 3
+V3 1 3 3
+N 0 0 1
+Triangle Back_0_3_0 White
+V1 -2 3 3
+V2 -1 3 3
+V3 -1 4 3
+N 0 0 1
+Triangle Back_0_3_1 White
+V1 -2 3 3
+V2 -1 4 3
+V3 -2 4 3
+N 0 0 1
+Triangle Back_1_3_0 White
+V1 -1 3 3
+V2 0 3 3
+V3 0 4 3
+N 0 0 1
+Triangle Back_1_3_1 White
+V1 -1 3 3
+V2 0 4 3
+V3 -1 4 3
+N 0 0 1
+Triangle Back_2_3_0 White
+V1 0 3 3
+V2 1 3 3
+V3 1 4 3
+N 0 0 1
+Triangle Back_2_3_1 White
+V1 0 3 3
+V2 1 4 3
+V3 0 4 3
+N 0 0 1
+Triangle Back_3_3_0 White
+V1 1 3 3
+V2 2 3 3
+V3 2 4 3
+N 0 0 1
+Triangle Back_3_3_1 White
+V1 1 3 3
+V2 2 4 3
+V3 1 4 3
+N 0 0 1
+Triangle Left_0_0_0 Green
+V1 -2 0 -1
+V2 -2 0 0
+V3 -2 1 0
+N -1 0 0
+Triangle Left_0_0_1 Green
+V1 -2 0 -1
+V2 -2 1 0
+V3 -2 1 -1
+N -1 0 0
+Triangle Left_1_0_0 Green
+V1 -2 0 0
+V2 -2 0 1
+V3 -2 1 1
+N -1 0 0
+Triangle Left_1_0_1 Green
+V1 -2 0 0
+V2 -2 1 1
+V3 -2 1 0
+N -1 0 0
+Triangle Left_2_0_0 Green
+V1 -2 0 1
+V2 -2 0 2
+V3 -2 1 2
+N -1 0 0
+Triangle Left_2_0_1 Green
+V1 -2 0 1
+V2 -2 1 2
+V3 -2 1 1
+N -1 0 0
+Triangle Left_3_0_0 Green
+V1 -2 0 2
+V2 -2 0 3
+V3 -2 1 3
+N -1 0 0
+Triangle Left_3_0_1 Green
+V1 -2 0 2
+V2 -2 1 3
+V3 -2 1 2
+N -1 0 0
+Triangle Left_0_1_0 Green
+V1 -2 1 -1
+V2 -2 1 0
+V3 -2 2 0
+N -1 0 0
+Triangle Left_0_1_1 Green
+V1 -2 1 -1
+V2 -2 2 0
+V3 -2 2 -1
+N -1 0 0
+Triangle Left_1_1_0 Green
+V1 -2 1 0
+V2 -2 1 1
+V3 -2 2 1
+N -1 0 0
+Triangle Left_1_1_1 Green
+V1 -2 1 0
+V2 -2 2 1
+V3 -2 2 0
+N -1 0 0
+Triangle Left_2_1_0 Green
+V1 -2 1 1
+V2 -2 1 2
+V3 -2 2 2
+N -1 0 0
+Triangle Left_2_1_1 Green
+V1 -2 1 1
+V2 -2 2 2
+V3 -2 2 1
+N -1 0 0
+Triangle Left_3_1_0 Green
+V1 -2 1 2
+V2 -2 1 3
+V3 -2 2 3
+N -1 0 0
+Triangle Left_3_1_1 Green
+V1 -2 1 2
+V2 -2 2 3
+V3 -2 2 2
+N -1 0 0
+Triangle Left_0_2_0 Green
+V1 -2 2 -1
+V2 -2 2 0
+V3 -2 3 0
+N -1 0 0
+Triangle Left_0_2_1 Green
+V1 -2 2 -1
+V2 -2 3 0
+V3 -2 3 -1
+N -1 0 0
+Triangle Left_1_2_0 Green
+V1 -2 2 0
+V2 -2 2 1
+V3 -2 3 1
+N -1 0 0
+Triangle Left_1_2_1 Green
+V1 -2 2 0
+V2 -2 3 1
+V3 -2 3 0
+N -1 0 0
+Triangle Left_2_2_0 Green
+V1 -2 2 1
+V2 -2 2 2
+V3 -2 3 2
+N -1 0 0
+Triangle Left_2_2_1 Green
+V1 -2 2 1
+V2 -2 3 2
+V3 -2 3 1
+N -1 0 0
+Triangle Left_3_2_0 Green
+V1 -2 2 2
+V2 -2 2 3
+V3 -2 3 3
+N -1 0 0
+Triangle Left_3_2_1 Green
+V1 -2 2 2
+V2 -2 3 3
+V3 -2 3 2
+N -1 0 0
+Triangle Left_0_3_0 Green
+V1 -2 3 -1
+V2 -2 3 0
+V3 -2 4 0
+N -1 0 0
+Triangle Left_0_3_1 Green
+V1 -2 3 -1
+V2 -2 4 0
+V3 -2 4 -1
+N -1 0 0
+Triangle Left_1_3_0 Green
+V1 -2 3 0
+V2 -2 3 1
+V3 -2 4 1
+N -1 0 0
+Triangle Left_1_3_1 Green
+V1 -2 3 0
+V2 -2 4 1
+V3 -2 4 0
+N -1 0 0
+Triangle Left_2_3_0 Green
+V1 -2 3 1
+V2 -2 3 2
+V3 -2 4 2
+N -1 0 0
+Triangle Left_2_3_1 Green
+V1 -2 3 1
+V2 -2 4 2
+V3 -2 4 1
+N -1 0 0
+Triangle Left_3_3_0 Green
+V1 -2 3 2
+V2 -2 3 3
+V3 -2 4 3
+N -1 0 0
+Triangle Left_3_3_1 Green
+V1 -2 3 2
+V2 -2 4 3
+V3 -2 4 2
+N -1 0 0
+Triangle Right_0_0_0 Red
+V1 2 0 -1
+V2 2 1 -1
+V3 2 1 0
+N 1 0 0
+Triangle Right_0_0_1 Red
+V1 2 0 -1
+V2 2 1 0
+V3 2 0 0
+N 1 0 0
+Triangle Right_1_0_0 Red
+V1 2 1 -1
+V2 2 2 -1
+V3 2 2 0
+N 1 0 0
+Triangle Right_1_0_1 Red
+V1 2 1 -1
+V2 2 2 0
+V3 2 1 0
+N 1 0 0
+Triangle Right_2_0_0 Red
+V1 2 2 -1
+V2 2 3 -1
+V3 2 3 0
+N 1 0 0
+Triangle Right_2_0_1 Red
+V1 2 2 -1
+V2 2 3 0
+V3 2 2 0
+N 1 0 0
+Triangle Right_3_0_0 Red
+V1 2 3 -1
+V2 2 4 -1
+V3 2 4 0
+N 1 0 0
+Triangle Right_3_0_1 Red
+V1 2 3 -1
+V2 2 4 0
+V3 2 3 0
+N 1 0 0
+Triangle Right_0_1_0 Red
+V1 2 0 0
+V2 2 1 0
+V3 2 1 1
+N 1 0 0
+Triangle Right_0_1_1 Red
+V1 2 0 0
+V2 2 1 1
+V3 2 0 1
+N 1 0 0
+Triangle Right_1_1_0 Red
+V1 2 1 0
+V2 2 2 0
+V3 2 2 1
+N 1 0 0
+Triangle Right_1_1_1 Red
+V1 2 1 0
+V2 2 2 1
+V3 2 1 1
+N 1 0 0
+Triangle Right_2_1_0 Red
+V1 2 2 0
+V2 2 3 0
+V3 2 3 1
+N 1 0 0
+Triangle Right_2_1_1 Red
+V1 2 2 0
+V2 2 3 1
+V3 2 2 1
+N 1 0 0
+Triangle Right_3_1_0 Red
+V1 2 3 0
+V2 2 4 0
+V3 2 4 1
+N 1 0 0
+Triangle Right_3_1_1 Red
+V1 2 3 0
+V2 2 4 1
+V3 2 3 1
+N 1 0 0
+Triangle Right_0_2_0 Red
+V1 2 0 1
+V2 2 1 1
+V3 2 1 2
+N 1 0 0
+Triangle Right_0_2_1 Red
+V1 2 0 1
+V2 2 1 2
+V3 2 0 2
+N 1 0 0
+Triangle Right_1_2_0 Red
+V1 2 1 1
+V2 2 2 1
+V3 2 2 2
+N 1 0 0
+Triangle Right_1_2_1 Red
+V1 2 1 1
+V2 2 2 2
+V3 2 1 2
+N 1 0 0
+Triangle Right_2_2_0 Red
+V1 2 2 1
+V2 2 3 1
+V3 2 3 2
+N 1 0 0
+Triangle Right_2_2_1 Red
+V1 2 2 1
+V2 2 3 2
+V3 2 2 2
+N 1 0 0
+Triangle Right_3_2_0 Red
+V1 2 3 1
+V2 2 4 1
+V3 2 4 2
+N 1 0 0
+Triangle Right_3_2_1 Red
+V1 2 3 1
+V2 2 4 2
+V3 2 3 2
+N 1 0 0
+Triangle Right_0_3_0 Red
+V1 2 0 2
+V2 2 1 2
+V3 2 1 3
+N 1 0 0
+Triangle Right_0_3_1 Red
+V1 2 0 2
+V2 2 1 3
+V3 2 0 3
+N 1 0 0
+Triangle Right_1_3_0 Red
+V1 2 1 2
+V2 2 2 2
+V3 2 2 3
+N 1 0 0
+Triangle Right_1_3_1 Red
+V1 2 1 2
+V2 2 2 3
+V3 2 1 3
+N 1 0 0
+Triangle Right_2_3_0 Red
+V1 2 2 2
+V2 2 3 2
+V3 2 3 3
+N 1 0 0
+Triangle Right_2_3_1 Red
+V1 2 2 2
+V2 2 3 3
+V3 2 2 3
+N 1 0 0
+Triangle Right_3_3_0 Red
+V1 2 3 2
+V2 2 4 2
+V3 2 4 3
+N 1 0 0
+Triangle Right_3_3_1 Red
+V1 2 3 2
+V2 2 4 3
+V3 2 3 3
+N 1 0 0
+Sphere MirrorBall Mirror
+P -0.87 0.85 0.5
+R 0.85
+N 0 1 0
+Sphere GlassBall Glass
+P 0.88 0.8 1.05
+R 0.8
+N 0 1 0
+Plane BlueTarget Blue
+P 0.55 0 2.97
+U 0.48 0 0
+V 0 2.4 0
+N 0 0 -1
+End
+Begin Light
+Point Key
+P 0 3.65 -0.05
+IRV 38 38 38
+End

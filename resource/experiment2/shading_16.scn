@@ -1,0 +1,19 @@
+# Lab2 preset shading_16. RGB wavelength approximation 650/550/450 nm.
+Begin Material
+Material Surface 5
+Prop ambientColor RGB 0.12 0.04 0.02
+Prop diffuseColor RGB 0.22 0.025 0.012
+Prop specularColor RGB 0.8 0.8 0.8
+Prop specularEx Float 16
+Prop eta RGB 0.237798595 1.00662687 1.24044118
+Prop kappa RGB 3.62641452 2.58230746 2.39294118
+Prop roughness Float 0.3
+Prop conductor Float 1
+Prop shadows Float 0
+Prop exposure Float 1
+End
+Begin Light
+Point Key
+IRV 48 48 48
+P -3 3 -4
+End
